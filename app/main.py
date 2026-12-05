@@ -8,7 +8,7 @@ from fastapi.responses import RedirectResponse
 app=FastAPI() 
 
 Base.metadata.create_all(bind=engine) # create the table in dataBase bind to it and table link to Base
-app.mount("/static",StaticFiles(directory="Todo_App/static"),name="static")#frontend
+app.mount("/static",StaticFiles(directory="app/static"),name="static")#frontend
 
 @app.get("/")
 def home(request:Request):

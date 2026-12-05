@@ -37,7 +37,7 @@ def get_db():
 db_dependency=Annotated[session,Depends(get_db)]
 
 #######################Front End#####################
-templates= Jinja2Templates(directory="Todo_App/Templates") #fronend
+templates= Jinja2Templates(directory="app/Templates") #fronend
 def redirect_to_login():
     redirect_response=RedirectResponse("/auth/login-page",status_code=status.HTTP_303_SEE_OTHER)
     redirect_response.delete_cookie(key='access_token')

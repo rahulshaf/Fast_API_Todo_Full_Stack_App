@@ -50,7 +50,7 @@ db_dependency=Annotated[session,Depends(get_db)]
 
 ############### Front End HTML Pages Render############
 
-templates= Jinja2Templates(directory="Todo_App/Templates") #fronend
+templates= Jinja2Templates(directory="app/Templates") #fronend
 
 @router.get("/login-page")
 async def render_login_page(request:Request):
